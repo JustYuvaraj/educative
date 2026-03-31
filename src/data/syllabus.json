@@ -1,0 +1,3993 @@
+[
+  {
+    "id": 1,
+    "title": "Two Pointers",
+    "totalCount": 27,
+    "description": "Get started with two-pointers to solve linear data structure problems efficiently.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Valid Palindrome",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/valid-palindrome/"
+      },
+      {
+        "id": 2,
+        "title": "3Sum",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/3sum/"
+      },
+      {
+        "id": 3,
+        "title": "Remove nth Node from End of List",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+      },
+      {
+        "id": 4,
+        "title": "Sort Colors",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/sort-colors/"
+      },
+      {
+        "id": 5,
+        "title": "Reverse Words in a String",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/reverse-words-in-a-string/"
+      },
+      {
+        "id": 6,
+        "title": "Valid Word Abbreviation",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/valid-word-abbreviation/"
+      },
+      {
+        "id": 7,
+        "title": "Valid Palindrome II",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/valid-palindrome-ii/"
+      },
+      {
+        "id": 8,
+        "title": "Lowest Common Ancestor of a Binary Tree III",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/"
+      },
+      {
+        "id": 9,
+        "title": "Strobogrammatic Number",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/strobogrammatic-number/"
+      },
+      {
+        "id": 10,
+        "title": "Minimum Number of Moves to Make Palindrome",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome/"
+      },
+      {
+        "id": 11,
+        "title": "Next Palindrome Using Same Digits",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/next-palindrome-using-same-digits/"
+      },
+      {
+        "id": 12,
+        "title": "Count Subarrays With Fixed Bounds",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/count-subarrays-with-fixed-bounds/"
+      },
+      {
+        "id": 13,
+        "title": "Find the Lexicographically Largest String From Box II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Find%20the%20Lexicographically%20Largest%20String%20From%20Box%20II%20leetcode"
+      },
+      {
+        "id": 14,
+        "title": "Get the Maximum Score",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/get-the-maximum-score/"
+      },
+      {
+        "id": 15,
+        "title": "Create Maximum Number",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/create-maximum-number/"
+      },
+      {
+        "id": 16,
+        "title": "Append Characters to String to Make Subsequence",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/"
+      },
+      {
+        "id": 17,
+        "title": "Squares of a Sorted Array",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/squares-of-a-sorted-array/"
+      },
+      {
+        "id": 18,
+        "title": "Reverse String",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/reverse-string/"
+      },
+      {
+        "id": 19,
+        "title": "Intersection of Two Linked Lists",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/intersection-of-two-linked-lists/"
+      },
+      {
+        "id": 20,
+        "title": "Partition Labels",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/partition-labels/"
+      },
+      {
+        "id": 21,
+        "title": "Remove Element",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/remove-element/"
+      },
+      {
+        "id": 22,
+        "title": "String Compression",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/string-compression/"
+      },
+      {
+        "id": 23,
+        "title": "Rotate Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/rotate-array/"
+      },
+      {
+        "id": 24,
+        "title": "Next Permutation",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/next-permutation/"
+      },
+      {
+        "id": 25,
+        "title": "Remove Duplicates from Sorted Array",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+      },
+      {
+        "id": 26,
+        "title": "Reverse Vowels of a String",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/reverse-vowels-of-a-string/"
+      },
+      {
+        "id": 27,
+        "title": "Is Subsequence",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/is-subsequence/"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Fast and Slow Pointers",
+    "totalCount": 10,
+    "description": "Master the steps to use fast and slow pointers for cycle detection and mid-point identification.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Linked List Cycle",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/linked-list-cycle/"
+      },
+      {
+        "id": 2,
+        "title": "Happy Number",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/happy-number/"
+      },
+      {
+        "id": 3,
+        "title": "Middle of the Linked List",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/middle-of-the-linked-list/"
+      },
+      {
+        "id": 4,
+        "title": "Circular Array Loop",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/circular-array-loop/"
+      },
+      {
+        "id": 5,
+        "title": "Find The Duplicate Number",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-the-duplicate-number/"
+      },
+      {
+        "id": 6,
+        "title": "Palindrome Linked List",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/palindrome-linked-list/"
+      },
+      {
+        "id": 7,
+        "title": "Linked List Cycle III",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/linked-list-cycle/"
+      },
+      {
+        "id": 8,
+        "title": "Linked List Cycle IV",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Linked%20List%20Cycle%20IV%20leetcode"
+      },
+      {
+        "id": 9,
+        "title": "Maximum Twin Sum of a Linked List",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/"
+      },
+      {
+        "id": 10,
+        "title": "Split a Circular Linked List",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/split-a-circular-linked-list/"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Sliding Window",
+    "totalCount": 19,
+    "description": "Break down the sliding window technique to solve computational problems with optimized efficiency.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Longest Repeating Character Replacement",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+      },
+      {
+        "id": 2,
+        "title": "Minimum Window Substring",
+        "isBlind75": true,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-window-substring/"
+      },
+      {
+        "id": 3,
+        "title": "Longest Substring without Repeating Characters",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+      },
+      {
+        "id": 4,
+        "title": "Best Time to Buy and Sell Stock",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+      },
+      {
+        "id": 5,
+        "title": "Repeated DNA Sequences",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/repeated-dna-sequences/"
+      },
+      {
+        "id": 6,
+        "title": "Sliding Window Maximum",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/sliding-window-maximum/"
+      },
+      {
+        "id": 7,
+        "title": "Minimum Window Subsequence",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-window-subsequence/"
+      },
+      {
+        "id": 8,
+        "title": "Minimum Size Subarray Sum",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-size-subarray-sum/"
+      },
+      {
+        "id": 9,
+        "title": "Fruit Into Baskets",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/fruit-into-baskets/"
+      },
+      {
+        "id": 10,
+        "title": "Frequency of the Most Frequent Element",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/frequency-of-the-most-frequent-element/"
+      },
+      {
+        "id": 11,
+        "title": "Maximum Average Subarray I",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/maximum-average-subarray-i/"
+      },
+      {
+        "id": 12,
+        "title": "Diet Plan Performance",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/diet-plan-performance/"
+      },
+      {
+        "id": 13,
+        "title": "Subarrays with K Different Integers",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/subarrays-with-k-different-integers/"
+      },
+      {
+        "id": 14,
+        "title": "Count Subarrays With Score Less Than K",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/count-subarrays-with-score-less-than-k/"
+      },
+      {
+        "id": 15,
+        "title": "Count Substrings With K-Frequency Characters II",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/count-substrings-with-k-frequency-characters-ii/"
+      },
+      {
+        "id": 16,
+        "title": "Substring with Concatenation of All Words",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/substring-with-concatenation-of-all-words/"
+      },
+      {
+        "id": 17,
+        "title": "Binary Subarrays With Sum",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/binary-subarrays-with-sum/"
+      },
+      {
+        "id": 18,
+        "title": "Permutation in String",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/permutation-in-string/"
+      },
+      {
+        "id": 19,
+        "title": "Number of Substrings Containing All Three Characters",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Intervals",
+    "totalCount": 11,
+    "description": "Solve problems in merging intervals, inserting and finding intersections of intervals, scheduler tasks, and determining employee free time.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Merge Intervals",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/merge-intervals/"
+      },
+      {
+        "id": 2,
+        "title": "Insert Interval",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/insert-interval/"
+      },
+      {
+        "id": 3,
+        "title": "Meeting Rooms II",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/meeting-rooms-ii/"
+      },
+      {
+        "id": 4,
+        "title": "Interval List Intersections",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/interval-list-intersections/"
+      },
+      {
+        "id": 5,
+        "title": "Employee Free Time",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/employee-free-time/"
+      },
+      {
+        "id": 6,
+        "title": "Task Scheduler",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/task-scheduler/"
+      },
+      {
+        "id": 7,
+        "title": "Remove Covered Intervals",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/remove-covered-intervals/"
+      },
+      {
+        "id": 8,
+        "title": "Count Days Without Meetings",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/count-days-without-meetings/"
+      },
+      {
+        "id": 9,
+        "title": "Car Pooling",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/car-pooling/"
+      },
+      {
+        "id": 10,
+        "title": "Data Stream as Disjoint Intervals",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/data-stream-as-disjoint-intervals/"
+      },
+      {
+        "id": 11,
+        "title": "Minimum Interval to Include Each Query",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-interval-to-include-each-query/"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "In-Place Manipulation of a Linked List",
+    "totalCount": 14,
+    "description": "Tackle in-place linked list manipulations for efficient and memory-optimized operations.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Reverse Linked List",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/reverse-linked-list/"
+      },
+      {
+        "id": 2,
+        "title": "Reorder List",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/reorder-list/"
+      },
+      {
+        "id": 3,
+        "title": "Reverse Nodes in k-Group",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/reverse-nodes-in-k-group/"
+      },
+      {
+        "id": 4,
+        "title": "Reverse Linked List II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/reverse-linked-list-ii/"
+      },
+      {
+        "id": 5,
+        "title": "Swapping Nodes in a Linked List",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/"
+      },
+      {
+        "id": 6,
+        "title": "Reverse Nodes In Even Length Groups",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/reverse-nodes-in-even-length-groups/"
+      },
+      {
+        "id": 7,
+        "title": "Swap Nodes in Pairs",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/swap-nodes-in-pairs/"
+      },
+      {
+        "id": 8,
+        "title": "Split Linked List in Parts",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/split-linked-list-in-parts/"
+      },
+      {
+        "id": 9,
+        "title": "Remove Linked List Elements",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/remove-linked-list-elements/"
+      },
+      {
+        "id": 10,
+        "title": "Delete N Nodes After M Nodes of a Linked List",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/delete-n-nodes-after-m-nodes-of-a-linked-list/"
+      },
+      {
+        "id": 11,
+        "title": "Remove Duplicates from Sorted List",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/"
+      },
+      {
+        "id": 12,
+        "title": "Insert into a Sorted Circular Linked List",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/"
+      },
+      {
+        "id": 13,
+        "title": "Odd Even Linked List",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/odd-even-linked-list/"
+      },
+      {
+        "id": 14,
+        "title": "Rotate List",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/rotate-list/"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Two Heaps",
+    "totalCount": 12,
+    "description": "Master the steps to optimize dynamic data processing and decision-making using heaps.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Find Median from a Data Stream",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Find%20Median%20from%20a%20Data%20Stream%20leetcode"
+      },
+      {
+        "id": 2,
+        "title": "Maximize Capital",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Maximize%20Capital%20leetcode"
+      },
+      {
+        "id": 3,
+        "title": "Sliding Window Median",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/sliding-window-median/"
+      },
+      {
+        "id": 4,
+        "title": "Schedule Tasks on Minimum Machines",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Schedule%20Tasks%20on%20Minimum%20Machines%20leetcode"
+      },
+      {
+        "id": 5,
+        "title": "Meeting Rooms III",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/meeting-rooms-iii/"
+      },
+      {
+        "id": 6,
+        "title": "Minimum Cost to Connect Sticks",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-cost-to-connect-sticks/"
+      },
+      {
+        "id": 7,
+        "title": "Longest Happy String",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-happy-string/"
+      },
+      {
+        "id": 8,
+        "title": "Maximum Average Pass Ratio",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-average-pass-ratio/"
+      },
+      {
+        "id": 9,
+        "title": "The Number of the Smallest Unoccupied Chair",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/the-number-of-the-smallest-unoccupied-chair/"
+      },
+      {
+        "id": 10,
+        "title": "Largest Number After Digit Swaps by Parity",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/largest-number-after-digit-swaps-by-parity/"
+      },
+      {
+        "id": 11,
+        "title": "Find Right Interval",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-right-interval/"
+      },
+      {
+        "id": 12,
+        "title": "Construct Target Array with Multiple Sums",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/construct-target-array-with-multiple-sums/"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "K-way Merge",
+    "totalCount": 7,
+    "description": "Learn how to use k-way merge for efficient data merging and finding k-th small elements.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Merge Sorted Array",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/merge-sorted-array/"
+      },
+      {
+        "id": 2,
+        "title": "Merge K Sorted Lists",
+        "isBlind75": true,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/merge-k-sorted-lists/"
+      },
+      {
+        "id": 3,
+        "title": "Kth Smallest Number in M Sorted Lists",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Kth%20Smallest%20Number%20in%20M%20Sorted%20Lists%20leetcode"
+      },
+      {
+        "id": 4,
+        "title": "Find K Pairs with Smallest Sums",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/"
+      },
+      {
+        "id": 5,
+        "title": "Kth Smallest Element in a Sorted Matrix",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/"
+      },
+      {
+        "id": 6,
+        "title": "K-th Smallest Prime Fraction",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/k-th-smallest-prime-fraction/"
+      },
+      {
+        "id": 7,
+        "title": "Super Ugly Number",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/super-ugly-number/"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Top K Elements",
+    "totalCount": 18,
+    "description": "Walk through the top k elements pattern and learn efficient selection using heaps.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Top K Frequent Elements",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/top-k-frequent-elements/"
+      },
+      {
+        "id": 2,
+        "title": "Kth Largest Element in a Stream",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+      },
+      {
+        "id": 3,
+        "title": "Reorganize String",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/reorganize-string/"
+      },
+      {
+        "id": 4,
+        "title": "K Closest Points to Origin",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/k-closest-points-to-origin/"
+      },
+      {
+        "id": 5,
+        "title": "Kth Largest Element in an Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+      },
+      {
+        "id": 6,
+        "title": "Maximal Score After Applying K Operations",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximal-score-after-applying-k-operations/"
+      },
+      {
+        "id": 7,
+        "title": "Find the Kth Largest Integer in the Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-the-kth-largest-integer-in-the-array/"
+      },
+      {
+        "id": 8,
+        "title": "Third Maximum Number",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/third-maximum-number/"
+      },
+      {
+        "id": 9,
+        "title": "Find Subsequence of Length K with the Largest Sum",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/find-subsequence-of-length-k-with-the-largest-sum/"
+      },
+      {
+        "id": 10,
+        "title": "Minimum Cost to Hire K Workers",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-cost-to-hire-k-workers/"
+      },
+      {
+        "id": 11,
+        "title": "Smallest Range Covering Elements from K Lists",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/"
+      },
+      {
+        "id": 12,
+        "title": "Maximum Performance of a Team",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/maximum-performance-of-a-team/"
+      },
+      {
+        "id": 13,
+        "title": "K Maximum Sum Combinations From Two Arrays",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=K%20Maximum%20Sum%20Combinations%20From%20Two%20Arrays%20leetcode"
+      },
+      {
+        "id": 14,
+        "title": "K Empty Slots",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/k-empty-slots/"
+      },
+      {
+        "id": 15,
+        "title": "Find the K-Sum of an Array",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/find-the-k-sum-of-an-array/"
+      },
+      {
+        "id": 16,
+        "title": "Maximum Product After K Increments",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-product-after-k-increments/"
+      },
+      {
+        "id": 17,
+        "title": "Least Number of Unique Integers after K Removals",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/"
+      },
+      {
+        "id": 18,
+        "title": "Final Array State After K Multiplication Operations I",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i/"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Modified Binary Search",
+    "totalCount": 20,
+    "description": "Break apart modified binary search adaptations and solutions for diverse search problems.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Search in Rotated Sorted Array",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+      },
+      {
+        "id": 2,
+        "title": "Binary Search",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/binary-search/"
+      },
+      {
+        "id": 3,
+        "title": "First Bad Version",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/first-bad-version/"
+      },
+      {
+        "id": 4,
+        "title": "Find K Closest Elements",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-k-closest-elements/"
+      },
+      {
+        "id": 5,
+        "title": "Single Element in a Sorted Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/single-element-in-a-sorted-array/"
+      },
+      {
+        "id": 6,
+        "title": "Split Array Largest Sum",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/split-array-largest-sum/"
+      },
+      {
+        "id": 7,
+        "title": "The K Weakest Rows in a Matrix",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/"
+      },
+      {
+        "id": 8,
+        "title": "Maximum Value at a Given Index in a Bounded Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-value-at-a-given-index-in-a-bounded-array/"
+      },
+      {
+        "id": 9,
+        "title": "Search in Rotated Sorted Array II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/"
+      },
+      {
+        "id": 10,
+        "title": "Count Pairs Whose Sum is Less than Target",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/"
+      },
+      {
+        "id": 11,
+        "title": "Find Minimum in Rotated Sorted Array II",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/"
+      },
+      {
+        "id": 12,
+        "title": "Maximum Running Time of N Computers",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/maximum-running-time-of-n-computers/"
+      },
+      {
+        "id": 13,
+        "title": "Minimize Max Distance to Gas Station",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimize-max-distance-to-gas-station/"
+      },
+      {
+        "id": 14,
+        "title": "Divide Chocolate",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/divide-chocolate/"
+      },
+      {
+        "id": 15,
+        "title": "Split Array Into Two Arrays to Minimize Sum Difference",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Split%20Array%20Into%20Two%20Arrays%20to%20Minimize%20Sum%20Difference%20leetcode"
+      },
+      {
+        "id": 16,
+        "title": "Number of Flowers in Full Bloom",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/number-of-flowers-in-full-bloom/"
+      },
+      {
+        "id": 17,
+        "title": "Koko Eating Bananas",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/koko-eating-bananas/"
+      },
+      {
+        "id": 18,
+        "title": "Search Insert Position",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/search-insert-position/"
+      },
+      {
+        "id": 19,
+        "title": "Find Peak Element",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-peak-element/"
+      },
+      {
+        "id": 20,
+        "title": "Find First and Last Position of Element in Sorted Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Subsets",
+    "totalCount": 8,
+    "description": "Grasp the fundamentals of generating subsets, permutations, and combinations.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Subsets",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/subsets/"
+      },
+      {
+        "id": 2,
+        "title": "Permutations",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/permutations/"
+      },
+      {
+        "id": 3,
+        "title": "Letter Combinations of a Phone Number",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+      },
+      {
+        "id": 4,
+        "title": "Generate Parentheses",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/generate-parentheses/"
+      },
+      {
+        "id": 5,
+        "title": "Find K-Sum Subsets",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Find%20K-Sum%20Subsets%20leetcode"
+      },
+      {
+        "id": 6,
+        "title": "Letter Case Permutation",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/letter-case-permutation/"
+      },
+      {
+        "id": 7,
+        "title": "Letter Tile Possibilities",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/letter-tile-possibilities/"
+      },
+      {
+        "id": 8,
+        "title": "Subsets II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/subsets-ii/"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Greedy Techniques",
+    "totalCount": 22,
+    "description": "Dig into optimization problems with greedy algorithms through practical scenarios and solutions.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Jump Game I",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/jump-game/"
+      },
+      {
+        "id": 2,
+        "title": "Boats to Save People",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/boats-to-save-people/"
+      },
+      {
+        "id": 3,
+        "title": "Gas Stations",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Gas%20Stations%20leetcode"
+      },
+      {
+        "id": 4,
+        "title": "Two City Scheduling",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/two-city-scheduling/"
+      },
+      {
+        "id": 5,
+        "title": "Minimum Number of Refueling Stops",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-number-of-refueling-stops/"
+      },
+      {
+        "id": 6,
+        "title": "Largest Palindromic Number",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/largest-palindromic-number/"
+      },
+      {
+        "id": 7,
+        "title": "Jump Game II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/jump-game-ii/"
+      },
+      {
+        "id": 8,
+        "title": "Number of Steps to Reduce a Binary Number to One",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Number%20of%20Steps%20to%20Reduce%20a%20Binary%20Number%20to%20One%20leetcode"
+      },
+      {
+        "id": 9,
+        "title": "Rearranging Fruits",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/rearranging-fruits/"
+      },
+      {
+        "id": 10,
+        "title": "Maximum Swap",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-swap/"
+      },
+      {
+        "id": 11,
+        "title": "Can Place Flowers",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/can-place-flowers/"
+      },
+      {
+        "id": 12,
+        "title": "Largest Odd Number in String",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/largest-odd-number-in-string/"
+      },
+      {
+        "id": 13,
+        "title": "Assign Cookies",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/assign-cookies/"
+      },
+      {
+        "id": 14,
+        "title": "Candy",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/candy/"
+      },
+      {
+        "id": 15,
+        "title": "Minimum Replacements to Sort the Array",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-replacements-to-sort-the-array/"
+      },
+      {
+        "id": 16,
+        "title": "Sort an Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/sort-an-array/"
+      },
+      {
+        "id": 17,
+        "title": "Text Justification",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/text-justification/"
+      },
+      {
+        "id": 18,
+        "title": "Best Time to Buy and Sell Stock II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/"
+      },
+      {
+        "id": 19,
+        "title": "Wildcard Matching",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/wildcard-matching/"
+      },
+      {
+        "id": 20,
+        "title": "Remove K Digits",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/remove-k-digits/"
+      },
+      {
+        "id": 21,
+        "title": "Largest Number",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/largest-number/"
+      },
+      {
+        "id": 22,
+        "title": "Strong Password Checker",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/strong-password-checker/"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Backtracking",
+    "totalCount": 20,
+    "description": "Explore backtracking algorithm for solving complex problems like N-Queens, word search, binary tree paths, and Sudoku.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Word Search",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/word-search/"
+      },
+      {
+        "id": 2,
+        "title": "House Robber III",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/house-robber-iii/"
+      },
+      {
+        "id": 3,
+        "title": "N-Queens II",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/n-queens-ii/"
+      },
+      {
+        "id": 4,
+        "title": "Restore IP Addresses",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/restore-ip-addresses/"
+      },
+      {
+        "id": 5,
+        "title": "Flood Fill",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/flood-fill/"
+      },
+      {
+        "id": 6,
+        "title": "Minimum Moves to Spread Stones Over Grid",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid/"
+      },
+      {
+        "id": 7,
+        "title": "Sudoku Solver",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/sudoku-solver/"
+      },
+      {
+        "id": 8,
+        "title": "Matchsticks to Square",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/matchsticks-to-square/"
+      },
+      {
+        "id": 9,
+        "title": "Binary Watch",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/binary-watch/"
+      },
+      {
+        "id": 10,
+        "title": "Optimal Account Balancing",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/optimal-account-balancing/"
+      },
+      {
+        "id": 11,
+        "title": "Split a String Into the Max Number of Unique Substrings",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/split-a-string-into-the-max-number-of-unique-substrings/"
+      },
+      {
+        "id": 12,
+        "title": "Binary Tree Paths",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/binary-tree-paths/"
+      },
+      {
+        "id": 13,
+        "title": "All Paths From Source to Target",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/all-paths-from-source-to-target/"
+      },
+      {
+        "id": 14,
+        "title": "Remove Invalid Parentheses",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/remove-invalid-parentheses/"
+      },
+      {
+        "id": 15,
+        "title": "Unique Paths III",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/unique-paths-iii/"
+      },
+      {
+        "id": 16,
+        "title": "N-Queens",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/n-queens/"
+      },
+      {
+        "id": 17,
+        "title": "Combinations",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/combinations/"
+      },
+      {
+        "id": 18,
+        "title": "Word Ladder II",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/word-ladder-ii/"
+      },
+      {
+        "id": 19,
+        "title": "Flip Game",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/flip-game/"
+      },
+      {
+        "id": 20,
+        "title": "Additive Number",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/additive-number/"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Dynamic Programming",
+    "totalCount": 38,
+    "description": "Build on dynamic programming concepts to efficiently solve complex optimization problems.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Coin Change",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/coin-change/"
+      },
+      {
+        "id": 2,
+        "title": "Counting Bits",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/counting-bits/"
+      },
+      {
+        "id": 3,
+        "title": "Maximum Product Subarray",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-product-subarray/"
+      },
+      {
+        "id": 4,
+        "title": "Combination Sum",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/combination-sum/"
+      },
+      {
+        "id": 5,
+        "title": "Word Break",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/word-break/"
+      },
+      {
+        "id": 6,
+        "title": "Palindromic Substrings",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/palindromic-substrings/"
+      },
+      {
+        "id": 7,
+        "title": "Longest Common Subsequence",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-common-subsequence/"
+      },
+      {
+        "id": 8,
+        "title": "Decode Ways",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/decode-ways/"
+      },
+      {
+        "id": 9,
+        "title": "Climbing Stairs",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/climbing-stairs/"
+      },
+      {
+        "id": 10,
+        "title": "0/1 Knapsack",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=0%2F1%20Knapsack%20leetcode"
+      },
+      {
+        "id": 11,
+        "title": "N-th Tribonacci Number",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/n-th-tribonacci-number/"
+      },
+      {
+        "id": 12,
+        "title": "Partition Equal Subset Sum",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/partition-equal-subset-sum/"
+      },
+      {
+        "id": 13,
+        "title": "01 Matrix",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/01-matrix/"
+      },
+      {
+        "id": 14,
+        "title": "House Robber II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/house-robber-ii/"
+      },
+      {
+        "id": 15,
+        "title": "Word Break II",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/word-break-ii/"
+      },
+      {
+        "id": 16,
+        "title": "Count the Number of Good Subsequences",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/count-the-number-of-good-subsequences/"
+      },
+      {
+        "id": 17,
+        "title": "Binary Tree Cameras",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/binary-tree-cameras/"
+      },
+      {
+        "id": 18,
+        "title": "Number of Ways to Form a Target String Given a Dictionary",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary/"
+      },
+      {
+        "id": 19,
+        "title": "Pascal's Triangle",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Pascal's%20Triangle%20leetcode"
+      },
+      {
+        "id": 20,
+        "title": "Triangle",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/triangle/"
+      },
+      {
+        "id": 21,
+        "title": "Frog Jump",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/frog-jump/"
+      },
+      {
+        "id": 22,
+        "title": "Cherry Pickup",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/cherry-pickup/"
+      },
+      {
+        "id": 23,
+        "title": "Regular Expression Matching",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/regular-expression-matching/"
+      },
+      {
+        "id": 24,
+        "title": "Dungeon Game",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/dungeon-game/"
+      },
+      {
+        "id": 25,
+        "title": "Burst Balloons",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/burst-balloons/"
+      },
+      {
+        "id": 26,
+        "title": "Shortest Common Supersequence",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/shortest-common-supersequence/"
+      },
+      {
+        "id": 27,
+        "title": "Interleaving String",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/interleaving-string/"
+      },
+      {
+        "id": 28,
+        "title": "Maximal Rectangle",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/maximal-rectangle/"
+      },
+      {
+        "id": 29,
+        "title": "Longest Increasing Path in a Matrix",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/"
+      },
+      {
+        "id": 30,
+        "title": "Min Cost Climbing Stairs",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/min-cost-climbing-stairs/"
+      },
+      {
+        "id": 31,
+        "title": "Number of Longest Increasing Subsequence",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/"
+      },
+      {
+        "id": 32,
+        "title": "Distinct Subsequences",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/distinct-subsequences/"
+      },
+      {
+        "id": 33,
+        "title": "Cheapest Flights Within K Stops",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+      },
+      {
+        "id": 34,
+        "title": "Minimum Path Sum",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-path-sum/"
+      },
+      {
+        "id": 35,
+        "title": "Best Time to Buy and Sell Stock III",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/"
+      },
+      {
+        "id": 36,
+        "title": "Maximal Square",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximal-square/"
+      },
+      {
+        "id": 37,
+        "title": "The Number of Good Subsets",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/the-number-of-good-subsets/"
+      },
+      {
+        "id": 38,
+        "title": "Freedom Trail",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/freedom-trail/"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Cyclic Sort",
+    "totalCount": 6,
+    "description": "Step through cyclic sort concepts to efficiently handle various missing and corrupt number scenarios.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Missing Number",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/missing-number/"
+      },
+      {
+        "id": 2,
+        "title": "First Missing Positive",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/first-missing-positive/"
+      },
+      {
+        "id": 3,
+        "title": "Find the Corrupt Pair",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Find%20the%20Corrupt%20Pair%20leetcode"
+      },
+      {
+        "id": 4,
+        "title": "Find the First K Missing Positive Numbers",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Find%20the%20First%20K%20Missing%20Positive%20Numbers%20leetcode"
+      },
+      {
+        "id": 5,
+        "title": "Sort Array By Parity II",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/sort-array-by-parity-ii/"
+      },
+      {
+        "id": 6,
+        "title": "Cyclic Sort",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Cyclic%20Sort%20leetcode"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Topological Sort",
+    "totalCount": 9,
+    "description": "Unpack the core of topological sort, focusing on ordering dependencies and resolving compilation sequences efficiently.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Alien Dictionary",
+        "isBlind75": true,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/alien-dictionary/"
+      },
+      {
+        "id": 2,
+        "title": "Course Schedule",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": null
+      },
+      {
+        "id": 3,
+        "title": "Compilation Order",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Compilation%20Order%20leetcode"
+      },
+      {
+        "id": 4,
+        "title": "Verifying an Alien Dictionary",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/verifying-an-alien-dictionary/"
+      },
+      {
+        "id": 5,
+        "title": "Course Schedule II",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": null
+      },
+      {
+        "id": 6,
+        "title": "Find All Possible Recipes from Given Supplies",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/"
+      },
+      {
+        "id": 7,
+        "title": "Build a Matrix with Conditions",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/build-a-matrix-with-conditions/"
+      },
+      {
+        "id": 8,
+        "title": "Longest Path With Different Adjacent Characters",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/longest-path-with-different-adjacent-characters/"
+      },
+      {
+        "id": 9,
+        "title": "Sort Items by Groups Respecting Dependencies",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Sort and Search",
+    "totalCount": 18,
+    "description": "Solve problems by organizing data through sorting and applying binary search, two-pointer, and sliding window for efficient solutions.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Sum of Mutated Array Closest to Target",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/sum-of-mutated-array-closest-to-target/"
+      },
+      {
+        "id": 2,
+        "title": "Contains Duplicate II",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/contains-duplicate-ii/"
+      },
+      {
+        "id": 3,
+        "title": "Find K-th Smallest Pair Distance",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/find-k-th-smallest-pair-distance/"
+      },
+      {
+        "id": 4,
+        "title": "Maximum Number of Integers to Choose from a Range I",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/"
+      },
+      {
+        "id": 5,
+        "title": "Find the Distance Value Between Two Arrays",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/find-the-distance-value-between-two-arrays/"
+      },
+      {
+        "id": 6,
+        "title": "Find Target Indices After Sorting Array",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/find-target-indices-after-sorting-array/"
+      },
+      {
+        "id": 7,
+        "title": "Russian Doll Envelopes",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/russian-doll-envelopes/"
+      },
+      {
+        "id": 8,
+        "title": "Minimum Operations to Make All Array Elements Equal",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-operations-to-make-all-array-elements-equal/"
+      },
+      {
+        "id": 9,
+        "title": "Longest Subsequence With Limited Sum",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/longest-subsequence-with-limited-sum/"
+      },
+      {
+        "id": 10,
+        "title": "Range Sum of Sorted Subarray Sums",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/range-sum-of-sorted-subarray-sums/"
+      },
+      {
+        "id": 11,
+        "title": "Magnetic Force Between Two Balls",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/magnetic-force-between-two-balls/"
+      },
+      {
+        "id": 12,
+        "title": "Minimum Space Wasted from Packaging",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-space-wasted-from-packaging/"
+      },
+      {
+        "id": 13,
+        "title": "Two Sum Less Than K",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/two-sum-less-than-k/"
+      },
+      {
+        "id": 14,
+        "title": "Valid Triangle Number",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/valid-triangle-number/"
+      },
+      {
+        "id": 15,
+        "title": "Count Pairs in Two Arrays",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/count-pairs-in-two-arrays/"
+      },
+      {
+        "id": 16,
+        "title": "Put Marbles in Bags",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/put-marbles-in-bags/"
+      },
+      {
+        "id": 17,
+        "title": "H-Index",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/h-index/"
+      },
+      {
+        "id": 18,
+        "title": "Reverse Pairs",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/reverse-pairs/"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Matrices",
+    "totalCount": 18,
+    "description": "Go hands-on with matrix operations, transformations, and efficient traversal techniques in coding.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Set Matrix Zeros",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Set%20Matrix%20Zeros%20leetcode"
+      },
+      {
+        "id": 2,
+        "title": "Rotate Image",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/rotate-image/"
+      },
+      {
+        "id": 3,
+        "title": "Spiral Matrix",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/spiral-matrix/"
+      },
+      {
+        "id": 4,
+        "title": "Where Will the Ball Fall",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/where-will-the-ball-fall/"
+      },
+      {
+        "id": 5,
+        "title": "Island Perimeter",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/island-perimeter/"
+      },
+      {
+        "id": 6,
+        "title": "Convert 1D Array Into 2D Array",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/convert-1d-array-into-2d-array/"
+      },
+      {
+        "id": 7,
+        "title": "Spiral Matrix II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/spiral-matrix-ii/"
+      },
+      {
+        "id": 8,
+        "title": "Flip Columns For Maximum Number of Equal Rows",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/flip-columns-for-maximum-number-of-equal-rows/"
+      },
+      {
+        "id": 9,
+        "title": "Number of Spaces Cleaning Robot Cleaned",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/number-of-spaces-cleaning-robot-cleaned/"
+      },
+      {
+        "id": 10,
+        "title": "Transpose Matrix",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/transpose-matrix/"
+      },
+      {
+        "id": 11,
+        "title": "Count Negative Numbers in a Sorted Matrix",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/"
+      },
+      {
+        "id": 12,
+        "title": "Minimum Time Takes to Reach Destination Without Drowning",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-time-takes-to-reach-destination-without-drowning/"
+      },
+      {
+        "id": 13,
+        "title": "Smallest Rectangle Enclosing Black Pixels",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/smallest-rectangle-enclosing-black-pixels/"
+      },
+      {
+        "id": 14,
+        "title": "Minimize Maximum Value in a Grid",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimize-maximum-value-in-a-grid/"
+      },
+      {
+        "id": 15,
+        "title": "Kth Smallest Number in Multiplication Table",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/kth-smallest-number-in-multiplication-table/"
+      },
+      {
+        "id": 16,
+        "title": "Swim in Rising Water",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/swim-in-rising-water/"
+      },
+      {
+        "id": 17,
+        "title": "Best Meeting Point",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/best-meeting-point/"
+      },
+      {
+        "id": 18,
+        "title": "Game of Life",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/game-of-life/"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Stacks",
+    "totalCount": 17,
+    "description": "Apply your skills to use stacks for various tasks, including calculators, string manipulation, and queuing.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Valid Parentheses",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/valid-parentheses/"
+      },
+      {
+        "id": 2,
+        "title": "Basic Calculator",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/basic-calculator/"
+      },
+      {
+        "id": 3,
+        "title": "Remove All Adjacent Duplicates In String",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/"
+      },
+      {
+        "id": 4,
+        "title": "Minimum Remove to Make Valid Parentheses",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/"
+      },
+      {
+        "id": 5,
+        "title": "Exclusive Time of Functions",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/exclusive-time-of-functions/"
+      },
+      {
+        "id": 6,
+        "title": "Flatten Nested List Iterator",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/flatten-nested-list-iterator/"
+      },
+      {
+        "id": 7,
+        "title": "Implement Queue Using Stacks",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/implement-queue-using-stacks/"
+      },
+      {
+        "id": 8,
+        "title": "Decode String",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/decode-string/"
+      },
+      {
+        "id": 9,
+        "title": "Daily Temperatures",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/daily-temperatures/"
+      },
+      {
+        "id": 10,
+        "title": "Minimum String Length After Removing Substrings",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/minimum-string-length-after-removing-substrings/"
+      },
+      {
+        "id": 11,
+        "title": "Number of Valid Subarrays",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/number-of-valid-subarrays/"
+      },
+      {
+        "id": 12,
+        "title": "Number of Visible People in a Queue",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/number-of-visible-people-in-a-queue/"
+      },
+      {
+        "id": 13,
+        "title": "Parsing A Boolean Expression",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/parsing-a-boolean-expression/"
+      },
+      {
+        "id": 14,
+        "title": "Remove Duplicate Letters",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/remove-duplicate-letters/"
+      },
+      {
+        "id": 15,
+        "title": "Longest Valid Parentheses",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/longest-valid-parentheses/"
+      },
+      {
+        "id": 16,
+        "title": "Next Greater Element IV",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/next-greater-element-iv/"
+      },
+      {
+        "id": 17,
+        "title": "Maximum Width Ramp",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-width-ramp/"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Graphs",
+    "totalCount": 17,
+    "description": "Deepen your knowledge of graph theory, algorithms, practical solutions, and real-world applications.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Clone Graph",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/clone-graph/"
+      },
+      {
+        "id": 2,
+        "title": "Graph Valid Tree",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/graph-valid-tree/"
+      },
+      {
+        "id": 3,
+        "title": "Network Delay Time",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/network-delay-time/"
+      },
+      {
+        "id": 4,
+        "title": "Paths in Maze That Lead to Same Room",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/paths-in-maze-that-lead-to-same-room/"
+      },
+      {
+        "id": 5,
+        "title": "Bus Routes",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/bus-routes/"
+      },
+      {
+        "id": 6,
+        "title": "Reconstruct Itinerary",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/reconstruct-itinerary/"
+      },
+      {
+        "id": 7,
+        "title": "Lucky Numbers in a Matrix",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/lucky-numbers-in-a-matrix/"
+      },
+      {
+        "id": 8,
+        "title": "Path with Maximum Probability",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/path-with-maximum-probability/"
+      },
+      {
+        "id": 9,
+        "title": "Reorder Routes to Make All Paths Lead to the City Zero",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/"
+      },
+      {
+        "id": 10,
+        "title": "Tree Diameter",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/tree-diameter/"
+      },
+      {
+        "id": 11,
+        "title": "Find the Town Judge",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/find-the-town-judge/"
+      },
+      {
+        "id": 12,
+        "title": "Find Center of Star Graph",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/find-center-of-star-graph/"
+      },
+      {
+        "id": 13,
+        "title": "Longest Cycle in a Graph",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/longest-cycle-in-a-graph/"
+      },
+      {
+        "id": 14,
+        "title": "Minimum Cost to Make at Least One Valid Path in a Grid",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/"
+      },
+      {
+        "id": 15,
+        "title": "Shortest Cycle in a Graph",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/shortest-cycle-in-a-graph/"
+      },
+      {
+        "id": 16,
+        "title": "Shortest Path Visiting All Nodes",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/shortest-path-visiting-all-nodes/"
+      },
+      {
+        "id": 17,
+        "title": "Max Area of Island",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/max-area-of-island/"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Tree Depth-First Search",
+    "totalCount": 21,
+    "description": "Follow the process of exploring tree structures and implementing various binary tree problems.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Serialize and Deserialize Binary Tree",
+        "isBlind75": true,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+      },
+      {
+        "id": 2,
+        "title": "Invert Binary Tree",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/invert-binary-tree/"
+      },
+      {
+        "id": 3,
+        "title": "Binary Tree Maximum Path Sum",
+        "isBlind75": true,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+      },
+      {
+        "id": 4,
+        "title": "Build Binary Tree from Preorder and Inorder Traversal",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Build%20Binary%20Tree%20from%20Preorder%20and%20Inorder%20Traversal%20leetcode"
+      },
+      {
+        "id": 5,
+        "title": "Lowest Common Ancestor of a Binary Tree",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+      },
+      {
+        "id": 6,
+        "title": "Validate Binary Search Tree",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/validate-binary-search-tree/"
+      },
+      {
+        "id": 7,
+        "title": "Maximum Depth of Binary Tree",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+      },
+      {
+        "id": 8,
+        "title": "Kth Smallest Element in a BST",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+      },
+      {
+        "id": 9,
+        "title": "Flatten Binary Tree to Linked List",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/"
+      },
+      {
+        "id": 10,
+        "title": "Diameter of Binary Tree",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/diameter-of-binary-tree/"
+      },
+      {
+        "id": 11,
+        "title": "Convert Sorted Array to Binary Search Tree",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/"
+      },
+      {
+        "id": 12,
+        "title": "Binary Tree Right Side View",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/binary-tree-right-side-view/"
+      },
+      {
+        "id": 13,
+        "title": "Nested List Weight Sum II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/nested-list-weight-sum-ii/"
+      },
+      {
+        "id": 14,
+        "title": "Inorder Successor in BST",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/inorder-successor-in-bst/"
+      },
+      {
+        "id": 15,
+        "title": "Height of Binary Tree After Subtree Removal Queries",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/"
+      },
+      {
+        "id": 16,
+        "title": "Delete Nodes And Return Forest",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/delete-nodes-and-return-forest/"
+      },
+      {
+        "id": 17,
+        "title": "Sum of Distances in a Tree",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Sum%20of%20Distances%20in%20a%20Tree%20leetcode"
+      },
+      {
+        "id": 18,
+        "title": "Recover a Tree From Preorder Traversal",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/recover-a-tree-from-preorder-traversal/"
+      },
+      {
+        "id": 19,
+        "title": "Binary Tree Preorder Traversal",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/binary-tree-preorder-traversal/"
+      },
+      {
+        "id": 20,
+        "title": "Univalued Binary Tree",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/univalued-binary-tree/"
+      },
+      {
+        "id": 21,
+        "title": "Path Sum",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/path-sum/"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Tree Breadth-First Search",
+    "totalCount": 13,
+    "description": "Piece together the parts of the Tree BFS traversal, focusing on various traversal methods.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Level Order Traversal of Binary Tree",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Level%20Order%20Traversal%20of%20Binary%20Tree%20leetcode"
+      },
+      {
+        "id": 2,
+        "title": "Binary Tree Zigzag Level Order Traversal",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+      },
+      {
+        "id": 3,
+        "title": "Populating Next Right Pointers in Each Node",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/"
+      },
+      {
+        "id": 4,
+        "title": "Vertical Order Traversal of a Binary Tree",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/"
+      },
+      {
+        "id": 5,
+        "title": "Symmetric Tree",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/symmetric-tree/"
+      },
+      {
+        "id": 6,
+        "title": "Word Ladder",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/word-ladder/"
+      },
+      {
+        "id": 7,
+        "title": "Connect All Siblings of a Binary Tree",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Connect%20All%20Siblings%20of%20a%20Binary%20Tree%20leetcode"
+      },
+      {
+        "id": 8,
+        "title": "Two Sum IV - Input is a BST",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/"
+      },
+      {
+        "id": 9,
+        "title": "Find Minimum Diameter After Merging Two Trees",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/find-minimum-diameter-after-merging-two-trees/"
+      },
+      {
+        "id": 10,
+        "title": "Closest Node to Path in Tree",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/closest-node-to-path-in-tree/"
+      },
+      {
+        "id": 11,
+        "title": "Frog Position After T Seconds",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/frog-position-after-t-seconds/"
+      },
+      {
+        "id": 12,
+        "title": "Average of Levels in Binary Tree",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/average-of-levels-in-binary-tree/"
+      },
+      {
+        "id": 13,
+        "title": "Open the Lock",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/open-the-lock/"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Trie",
+    "totalCount": 15,
+    "description": "Step through efficient trie implementations to optimize search suggestions, word replacements, and common prefix finding.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Implement Trie",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Implement%20Trie%20leetcode"
+      },
+      {
+        "id": 2,
+        "title": "Design Add and Search Words Data Structure",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/design-add-and-search-words-data-structure/"
+      },
+      {
+        "id": 3,
+        "title": "Word Search II",
+        "isBlind75": true,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/word-search-ii/"
+      },
+      {
+        "id": 4,
+        "title": "Search Suggestions System",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/search-suggestions-system/"
+      },
+      {
+        "id": 5,
+        "title": "Replace Words",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/replace-words/"
+      },
+      {
+        "id": 6,
+        "title": "Top K Frequent Words",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/top-k-frequent-words/"
+      },
+      {
+        "id": 7,
+        "title": "Lexicographical Numbers",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/lexicographical-numbers/"
+      },
+      {
+        "id": 8,
+        "title": "Longest Common Prefix",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/longest-common-prefix/"
+      },
+      {
+        "id": 9,
+        "title": "Index Pairs of a String",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/index-pairs-of-a-string/"
+      },
+      {
+        "id": 10,
+        "title": "K-th Smallest in Lexicographical Order",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/k-th-smallest-in-lexicographical-order/"
+      },
+      {
+        "id": 11,
+        "title": "Palindrome Pairs",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/palindrome-pairs/"
+      },
+      {
+        "id": 12,
+        "title": "Longest Common Suffix Queries",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/longest-common-suffix-queries/"
+      },
+      {
+        "id": 13,
+        "title": "Map Sum Pairs",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/map-sum-pairs/"
+      },
+      {
+        "id": 14,
+        "title": "Check If a Word is a Prefix of Any Word in a Sentence",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Check%20If%20a%20Word%20is%20a%20Prefix%20of%20Any%20Word%20in%20a%20Sentence%20leetcode"
+      },
+      {
+        "id": 15,
+        "title": "Longest Word With All Prefixes",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-word-with-all-prefixes/"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Hash Maps",
+    "totalCount": 29,
+    "description": "Discover the logic behind implementing efficient hash maps and their applications in problem-solving.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Design HashMap",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/design-hashmap/"
+      },
+      {
+        "id": 2,
+        "title": "Fraction to Recurring Decimal",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/fraction-to-recurring-decimal/"
+      },
+      {
+        "id": 3,
+        "title": "Logger Rate Limiter",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/logger-rate-limiter/"
+      },
+      {
+        "id": 4,
+        "title": "Next Greater Element I",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/next-greater-element-i/"
+      },
+      {
+        "id": 5,
+        "title": "Isomorphic Strings",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/isomorphic-strings/"
+      },
+      {
+        "id": 6,
+        "title": "Find Duplicate File in System",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-duplicate-file-in-system/"
+      },
+      {
+        "id": 7,
+        "title": "Longest Palindrome",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/longest-palindrome/"
+      },
+      {
+        "id": 8,
+        "title": "Continuous Subarray Sum",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/continuous-subarray-sum/"
+      },
+      {
+        "id": 9,
+        "title": "Unique Number of Occurrences",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/unique-number-of-occurrences/"
+      },
+      {
+        "id": 10,
+        "title": "High Five",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/high-five/"
+      },
+      {
+        "id": 11,
+        "title": "Bulls and Cows",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/bulls-and-cows/"
+      },
+      {
+        "id": 12,
+        "title": "Number of Wonderful Substrings",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/number-of-wonderful-substrings/"
+      },
+      {
+        "id": 13,
+        "title": "Number of Distinct Islands",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/number-of-distinct-islands/"
+      },
+      {
+        "id": 14,
+        "title": "Custom Sort String",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/custom-sort-string/"
+      },
+      {
+        "id": 15,
+        "title": "Total Appeal of a String",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/total-appeal-of-a-string/"
+      },
+      {
+        "id": 16,
+        "title": "Dot Product of Two Sparse Vectors",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/dot-product-of-two-sparse-vectors/"
+      },
+      {
+        "id": 17,
+        "title": "Longest Happy Prefix",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/longest-happy-prefix/"
+      },
+      {
+        "id": 18,
+        "title": "Find Longest Self-Contained Substring",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/find-longest-self-contained-substring/"
+      },
+      {
+        "id": 19,
+        "title": "Intersection of Two Arrays",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/intersection-of-two-arrays/"
+      },
+      {
+        "id": 20,
+        "title": "Word Pattern",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/word-pattern/"
+      },
+      {
+        "id": 21,
+        "title": "Valid Sudoku",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/valid-sudoku/"
+      },
+      {
+        "id": 22,
+        "title": "Roman to Integer",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/roman-to-integer/"
+      },
+      {
+        "id": 23,
+        "title": "Contiguous Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/contiguous-array/"
+      },
+      {
+        "id": 24,
+        "title": "Jewels and Stones",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/jewels-and-stones/"
+      },
+      {
+        "id": 25,
+        "title": "Vowel Spellchecker",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/vowel-spellchecker/"
+      },
+      {
+        "id": 26,
+        "title": "N-Repeated Element in Size 2N Array",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/n-repeated-element-in-size-2n-array/"
+      },
+      {
+        "id": 27,
+        "title": "Powerful Integers",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/powerful-integers/"
+      },
+      {
+        "id": 28,
+        "title": "Before and After Puzzle",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/before-and-after-puzzle/"
+      },
+      {
+        "id": 29,
+        "title": "Intersection of Two Arrays II",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/intersection-of-two-arrays-ii/"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Knowing What to Track",
+    "totalCount": 18,
+    "description": "Master the steps to efficiently track data, solve permutations, anagrams, and game design problems.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Valid Anagram",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/valid-anagram/"
+      },
+      {
+        "id": 2,
+        "title": "Group Anagrams",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/group-anagrams/"
+      },
+      {
+        "id": 3,
+        "title": "Palindrome Permutation",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/palindrome-permutation/"
+      },
+      {
+        "id": 4,
+        "title": "Design Tic-Tac-Toe",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/design-tic-tac-toe/"
+      },
+      {
+        "id": 5,
+        "title": "Maximum Frequency Stack",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/maximum-frequency-stack/"
+      },
+      {
+        "id": 6,
+        "title": "First Unique Character in a String",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/first-unique-character-in-a-string/"
+      },
+      {
+        "id": 7,
+        "title": "Find All Anagrams in a String",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-all-anagrams-in-a-string/"
+      },
+      {
+        "id": 8,
+        "title": "Longest Palindrome by Concatenating Two-Letter Words",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-palindrome-by-concatenating-two-letter-words/"
+      },
+      {
+        "id": 9,
+        "title": "Ransom Note",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/ransom-note/"
+      },
+      {
+        "id": 10,
+        "title": "Minimum Number of Pushes to Type Word II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/"
+      },
+      {
+        "id": 11,
+        "title": "Rank Teams by Votes",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/rank-teams-by-votes/"
+      },
+      {
+        "id": 12,
+        "title": "Pairs of Songs With Total Durations Divisible by 60",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/pairs-of-songs-with-total-durations-divisible-by-60/"
+      },
+      {
+        "id": 13,
+        "title": "Count Anagrams",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/count-anagrams/"
+      },
+      {
+        "id": 14,
+        "title": "Divide Array Into Increasing Sequences",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/divide-array-into-increasing-sequences/"
+      },
+      {
+        "id": 15,
+        "title": "Max Consecutive Ones",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/max-consecutive-ones/"
+      },
+      {
+        "id": 16,
+        "title": "Count and Say",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/count-and-say/"
+      },
+      {
+        "id": 17,
+        "title": "Find Words That Can Be Formed by Characters",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/find-words-that-can-be-formed-by-characters/"
+      },
+      {
+        "id": 18,
+        "title": "Check if One String Swap Can Make Strings Equal",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal/"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Union Find",
+    "totalCount": 14,
+    "description": "Enhance your skills in Union-Find to address diverse graph and connectivity problems.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Number of Islands",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/number-of-islands/"
+      },
+      {
+        "id": 2,
+        "title": "Longest Consecutive Sequence",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-consecutive-sequence/"
+      },
+      {
+        "id": 3,
+        "title": "Redundant Connection",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/redundant-connection/"
+      },
+      {
+        "id": 4,
+        "title": "Most Stones Removed with Same Row or Column",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/"
+      },
+      {
+        "id": 5,
+        "title": "Last Day Where You Can Still Cross",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/last-day-where-you-can-still-cross/"
+      },
+      {
+        "id": 6,
+        "title": "Regions Cut by Slashes",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/regions-cut-by-slashes/"
+      },
+      {
+        "id": 7,
+        "title": "Accounts Merge",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/accounts-merge/"
+      },
+      {
+        "id": 8,
+        "title": "Minimize Malware Spread",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimize-malware-spread/"
+      },
+      {
+        "id": 9,
+        "title": "Evaluate Division",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/evaluate-division/"
+      },
+      {
+        "id": 10,
+        "title": "Find if Path Exists in Graph",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/find-if-path-exists-in-graph/"
+      },
+      {
+        "id": 11,
+        "title": "The Skyline Problem",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/the-skyline-problem/"
+      },
+      {
+        "id": 12,
+        "title": "Similar String Groups",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/similar-string-groups/"
+      },
+      {
+        "id": 13,
+        "title": "Optimize Water Distribution in a Village",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/optimize-water-distribution-in-a-village/"
+      },
+      {
+        "id": 14,
+        "title": "Number of Islands II",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/number-of-islands-ii/"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Custom Data Structures",
+    "totalCount": 16,
+    "description": "Dig into creating and implementing custom data structures for solving specialized problems efficiently.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Snapshot Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/snapshot-array/"
+      },
+      {
+        "id": 2,
+        "title": "Time-Based Key-Value Store",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/time-based-key-value-store/"
+      },
+      {
+        "id": 3,
+        "title": "Implement LRU Cache",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Implement%20LRU%20Cache%20leetcode"
+      },
+      {
+        "id": 4,
+        "title": "Insert Delete GetRandom O(1)",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Insert%20Delete%20GetRandom%20O(1)%20leetcode"
+      },
+      {
+        "id": 5,
+        "title": "Min Stack",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/min-stack/"
+      },
+      {
+        "id": 6,
+        "title": "Range Module",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/range-module/"
+      },
+      {
+        "id": 7,
+        "title": "Shortest Word Distance II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/shortest-word-distance-ii/"
+      },
+      {
+        "id": 8,
+        "title": "LFU Cache",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/lfu-cache/"
+      },
+      {
+        "id": 9,
+        "title": "Moving Average from Data Stream",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/moving-average-from-data-stream/"
+      },
+      {
+        "id": 10,
+        "title": "Two Sum III - Data structure design",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/two-sum-iii-data-structure-design/"
+      },
+      {
+        "id": 11,
+        "title": "Range Sum Query - Immutable",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/range-sum-query-immutable/"
+      },
+      {
+        "id": 12,
+        "title": "Design HashSet",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/design-hashset/"
+      },
+      {
+        "id": 13,
+        "title": "Max Stack",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/max-stack/"
+      },
+      {
+        "id": 14,
+        "title": "Stream of Characters",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/stream-of-characters/"
+      },
+      {
+        "id": 15,
+        "title": "All O'one Data Structures",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=All%20O'one%20Data%20Structures%20leetcode"
+      },
+      {
+        "id": 16,
+        "title": "Finding MK Average",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/finding-mk-average/"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Bitwise Manipulation",
+    "totalCount": 17,
+    "description": "Explore bitwise operations for problem-solving and algorithm optimization.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Encode and Decode Strings",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/encode-and-decode-strings/"
+      },
+      {
+        "id": 2,
+        "title": "Reverse Bits",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/reverse-bits/"
+      },
+      {
+        "id": 3,
+        "title": "Find the Difference",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/find-the-difference/"
+      },
+      {
+        "id": 4,
+        "title": "Complement of Base 10 Integer",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/complement-of-base-10-integer/"
+      },
+      {
+        "id": 5,
+        "title": "Flipping an Image",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/flipping-an-image/"
+      },
+      {
+        "id": 6,
+        "title": "Single Number",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/single-number/"
+      },
+      {
+        "id": 7,
+        "title": "Single Number II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/single-number-ii/"
+      },
+      {
+        "id": 8,
+        "title": "Find the Longest Substring Having Vowels in Even Counts",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Find%20the%20Longest%20Substring%20Having%20Vowels%20in%20Even%20Counts%20leetcode"
+      },
+      {
+        "id": 9,
+        "title": "Longest Subarray With Maximum Bitwise AND",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and/"
+      },
+      {
+        "id": 10,
+        "title": "Count Triplets That Can Form Two Arrays of Equal XOR",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/count-triplets-that-can-form-two-arrays-of-equal-xor/"
+      },
+      {
+        "id": 11,
+        "title": "Sum of All Subset XOR Totals",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/sum-of-all-subset-xor-totals/"
+      },
+      {
+        "id": 12,
+        "title": "Find The K-th Lucky Number",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-the-k-th-lucky-number/"
+      },
+      {
+        "id": 13,
+        "title": "Minimum Number of K Consecutive Bit Flips",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-number-of-k-consecutive-bit-flips/"
+      },
+      {
+        "id": 14,
+        "title": "Minimum One Bit Operations to Make Integers Zero",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimum-one-bit-operations-to-make-integers-zero/"
+      },
+      {
+        "id": 15,
+        "title": "Triples with Bitwise AND Equal To Zero",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero/"
+      },
+      {
+        "id": 16,
+        "title": "Power of Two",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/power-of-two/"
+      },
+      {
+        "id": 17,
+        "title": "Hamming Distance",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/hamming-distance/"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Math and Geometry",
+    "totalCount": 37,
+    "description": "Explore math and geometry for problem-solving.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Minimum Area Rectangle",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-area-rectangle/"
+      },
+      {
+        "id": 2,
+        "title": "Maximum Area Rectangle With Point Constraints I",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-i/"
+      },
+      {
+        "id": 3,
+        "title": "Reverse Integer",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/reverse-integer/"
+      },
+      {
+        "id": 4,
+        "title": "Minimum Number of Lines to Cover Points",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-number-of-lines-to-cover-points/"
+      },
+      {
+        "id": 5,
+        "title": "Minimize Manhattan Distances",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/minimize-manhattan-distances/"
+      },
+      {
+        "id": 6,
+        "title": "Convex Polygon",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/convex-polygon/"
+      },
+      {
+        "id": 7,
+        "title": "Check If It Is a Straight Line",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/check-if-it-is-a-straight-line/"
+      },
+      {
+        "id": 8,
+        "title": "Minimum Cuts to Divide a Circle",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/minimum-cuts-to-divide-a-circle/"
+      },
+      {
+        "id": 9,
+        "title": "Valid Square",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/valid-square/"
+      },
+      {
+        "id": 10,
+        "title": "Rectangle Overlap",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/rectangle-overlap/"
+      },
+      {
+        "id": 11,
+        "title": "Minimum Time Visiting All Points",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/minimum-time-visiting-all-points/"
+      },
+      {
+        "id": 12,
+        "title": "Rectangle Area",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/rectangle-area/"
+      },
+      {
+        "id": 13,
+        "title": "Queries on Number of Points Inside a Circle",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/"
+      },
+      {
+        "id": 14,
+        "title": "Max Points on a Line",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/max-points-on-a-line/"
+      },
+      {
+        "id": 15,
+        "title": "Maximum Number of Visible Points",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/maximum-number-of-visible-points/"
+      },
+      {
+        "id": 16,
+        "title": "Detonate the Maximum Bombs",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/detonate-the-maximum-bombs/"
+      },
+      {
+        "id": 17,
+        "title": "Self Crossing",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/self-crossing/"
+      },
+      {
+        "id": 18,
+        "title": "Erect the Fence",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/erect-the-fence/"
+      },
+      {
+        "id": 19,
+        "title": "Nth Magical Number",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/nth-magical-number/"
+      },
+      {
+        "id": 20,
+        "title": "Add Strings",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/add-strings/"
+      },
+      {
+        "id": 21,
+        "title": "Perfect Squares",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/perfect-squares/"
+      },
+      {
+        "id": 22,
+        "title": "Palindrome Number",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/palindrome-number/"
+      },
+      {
+        "id": 23,
+        "title": "Fibonacci Number",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/fibonacci-number/"
+      },
+      {
+        "id": 24,
+        "title": "Integer to English Words",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/integer-to-english-words/"
+      },
+      {
+        "id": 25,
+        "title": "Add Two Numbers",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/add-two-numbers/"
+      },
+      {
+        "id": 26,
+        "title": "Plus One",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/plus-one/"
+      },
+      {
+        "id": 27,
+        "title": "Confusing Number",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/confusing-number/"
+      },
+      {
+        "id": 28,
+        "title": "Nim Game",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/nim-game/"
+      },
+      {
+        "id": 29,
+        "title": "Bulb Switcher",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/bulb-switcher/"
+      },
+      {
+        "id": 30,
+        "title": "Water and Jug Problem",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/water-and-jug-problem/"
+      },
+      {
+        "id": 31,
+        "title": "Poor Pigs",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/poor-pigs/"
+      },
+      {
+        "id": 32,
+        "title": "Add to Array-Form of Integer",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/add-to-array-form-of-integer/"
+      },
+      {
+        "id": 33,
+        "title": "Greatest Common Divisor of Strings",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/greatest-common-divisor-of-strings/"
+      },
+      {
+        "id": 34,
+        "title": "Count Substrings with Only One Distinct Letter",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/count-substrings-with-only-one-distinct-letter/"
+      },
+      {
+        "id": 35,
+        "title": "Equal Rational Numbers",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/equal-rational-numbers/"
+      },
+      {
+        "id": 36,
+        "title": "Adding Two Negabinary Numbers",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/adding-two-negabinary-numbers/"
+      },
+      {
+        "id": 37,
+        "title": "Power of Three",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/power-of-three/"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Challenge Yourself",
+    "totalCount": 46,
+    "description": "Test your understanding of various coding challenges focusing on algorithm efficiency.",
+    "problems": [
+      {
+        "id": 1,
+        "title": "Number of Connected Components in an Undirected Graph",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/"
+      },
+      {
+        "id": 2,
+        "title": "Pacific Atlantic Water Flow",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/pacific-atlantic-water-flow/"
+      },
+      {
+        "id": 3,
+        "title": "Contains Duplicate",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/contains-duplicate/"
+      },
+      {
+        "id": 4,
+        "title": "Maximum Subarray",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/maximum-subarray/"
+      },
+      {
+        "id": 5,
+        "title": "Two Sum",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/two-sum/"
+      },
+      {
+        "id": 6,
+        "title": "Find Minimum in Rotated Sorted Array",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+      },
+      {
+        "id": 7,
+        "title": "Non-overlapping Intervals",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/non-overlapping-intervals/"
+      },
+      {
+        "id": 8,
+        "title": "Meeting Rooms",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/meeting-rooms/"
+      },
+      {
+        "id": 9,
+        "title": "Subtree of Another Tree",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/subtree-of-another-tree/"
+      },
+      {
+        "id": 10,
+        "title": "Number of 1 Bits",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/number-of-1-bits/"
+      },
+      {
+        "id": 11,
+        "title": "Container with Most Water",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/container-with-most-water/"
+      },
+      {
+        "id": 12,
+        "title": "Product of Array Except Self",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/product-of-array-except-self/"
+      },
+      {
+        "id": 13,
+        "title": "Longest Increasing Subsequence",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-increasing-subsequence/"
+      },
+      {
+        "id": 14,
+        "title": "Sum of Two Integers",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/sum-of-two-integers/"
+      },
+      {
+        "id": 15,
+        "title": "Unique Paths",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/unique-paths/"
+      },
+      {
+        "id": 16,
+        "title": "Longest Palindromic Substring",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/longest-palindromic-substring/"
+      },
+      {
+        "id": 17,
+        "title": "House Robber",
+        "isBlind75": true,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/house-robber/"
+      },
+      {
+        "id": 18,
+        "title": "Same Tree",
+        "isBlind75": true,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/same-tree/"
+      },
+      {
+        "id": 19,
+        "title": "Shortest Bridge",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/shortest-bridge/"
+      },
+      {
+        "id": 20,
+        "title": "Median of Two Sorted Arrays",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+      },
+      {
+        "id": 21,
+        "title": "Largest Rectangle in Histogram",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+      },
+      {
+        "id": 22,
+        "title": "Sort List",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/sort-list/"
+      },
+      {
+        "id": 23,
+        "title": "Evaluate Reverse Polish Notation",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/"
+      },
+      {
+        "id": 24,
+        "title": "4Sum",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/4sum/"
+      },
+      {
+        "id": 25,
+        "title": "Loud and Rich",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/loud-and-rich/"
+      },
+      {
+        "id": 26,
+        "title": "Majority Element",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/majority-element/"
+      },
+      {
+        "id": 27,
+        "title": "Permutations II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/permutations-ii/"
+      },
+      {
+        "id": 28,
+        "title": "Number of Provinces",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/number-of-provinces/"
+      },
+      {
+        "id": 29,
+        "title": "Linked List Cycle II",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/linked-list-cycle-ii/"
+      },
+      {
+        "id": 30,
+        "title": "Minimum Flips to Make the Binary String Alternate",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://www.google.com/search?q=Minimum%20Flips%20to%20Make%20the%20Binary%20String%20Alternate%20leetcode"
+      },
+      {
+        "id": 31,
+        "title": "Lemonade Change",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/lemonade-change/"
+      },
+      {
+        "id": 32,
+        "title": "Find All Numbers Disappeared in an Array",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/"
+      },
+      {
+        "id": 33,
+        "title": "Find All Duplicates in an Array",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/find-all-duplicates-in-an-array/"
+      },
+      {
+        "id": 34,
+        "title": "Design In-Memory File System",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/design-in-memory-file-system/"
+      },
+      {
+        "id": 35,
+        "title": "Design File System",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/design-file-system/"
+      },
+      {
+        "id": 36,
+        "title": "Asteroid Collision",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/asteroid-collision/"
+      },
+      {
+        "id": 37,
+        "title": "Rotting Oranges",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/rotting-oranges/"
+      },
+      {
+        "id": 38,
+        "title": "Add Binary",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/add-binary/"
+      },
+      {
+        "id": 39,
+        "title": "Multiply Strings",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/multiply-strings/"
+      },
+      {
+        "id": 40,
+        "title": "Lowest Common Ancestor of a Binary Search Tree",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+      },
+      {
+        "id": 41,
+        "title": "Merge Two Sorted Lists",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/merge-two-sorted-lists/"
+      },
+      {
+        "id": 42,
+        "title": "Balanced Binary Tree",
+        "isBlind75": false,
+        "difficulty": "Easy",
+        "link": "https://leetcode.com/problems/balanced-binary-tree/"
+      },
+      {
+        "id": 43,
+        "title": "Maximum Profit in Job Scheduling",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/maximum-profit-in-job-scheduling/"
+      },
+      {
+        "id": 44,
+        "title": "Minimum Height Trees",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/minimum-height-trees/"
+      },
+      {
+        "id": 45,
+        "title": "String to Integer (atoi)",
+        "isBlind75": false,
+        "difficulty": "Medium",
+        "link": "https://leetcode.com/problems/string-to-integer-atoi/"
+      },
+      {
+        "id": 46,
+        "title": "Trapping Rain Water",
+        "isBlind75": false,
+        "difficulty": "Hard",
+        "link": "https://leetcode.com/problems/trapping-rain-water/"
+      }
+    ]
+  }
+]
